@@ -24,7 +24,11 @@ BUILDID="build-$RANDOM"
 INSTANCE="travisci/ci-garnet:trusty-1512502259-986baf0"
 docker run --name $BUILDID -dit $INSTANCE /sbin/init
 docker exec -it $BUILDID bash -l
+```
 
+Now you should be inside of the docker container shell:
+```shell
+# su - travis
 $ phpenv global 5.6
 $ git clone --depth=50 https://github.com/ronindesign/ts3phpframework.git ronindesign/ts3phpframework
 $ cd ronindesign/ts3phpframework
