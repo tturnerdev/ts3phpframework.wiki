@@ -28,11 +28,26 @@ Note on PHP and PHPUnit version compatibility:
 
 **Overview:** https://codeclimate.com/github/ronindesign/ts3phpframework
 
+### PHP Coding Standards Fixer
+
+**Version:** `^2.0`
+
+**Overview:** http://cs.sensiolabs.org/
+
 ## Pull Request Requirement
 
 Any pull request that adds functional code must be accompanied by related (unit) test(s).
 
 While unit tests are required, additional levels of testing, e.g. integration or acceptance, are greatly appreciated, but not required.
+
+We also recommend (but not require) you check your contribution against PSR for coding standards.
+You can easily check PSR-2 compliance with PHP CS Fixer already installed by composer:
+
+`php -n -d memory_limit=768M vendor/bin/php-cs-fixer fix --config=.php_cs --verbose --dry-run`
+
+If you want to include code diff (warning: may output lots of text), you can use `--diff` flag:
+
+`php -n -d memory_limit=768M vendor/bin/php-cs-fixer fix --config=.php_cs --verbose --diff --dry-run`
 
 ## Testing Types
 
