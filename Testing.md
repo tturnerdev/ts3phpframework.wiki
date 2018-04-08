@@ -1,5 +1,3 @@
-# Testing
-
 ## Targets
 | PHP | Database | Operating System | Character Encoding |
 | - | - | - | - |
