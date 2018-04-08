@@ -24,6 +24,10 @@ Note on PHP and PHPUnit version compatibility:
 
 **Overview:** https://coveralls.io/github/ronindesign/ts3phpframework
 
+### Code Climate [![Maintainability](https://api.codeclimate.com/v1/badges/2d622e0d178f85f5c363/maintainability)](https://codeclimate.com/github/ronindesign/ts3phpframework/maintainability) [![Test Coverage](https://api.codeclimate.com/v1/badges/2d622e0d178f85f5c363/test_coverage)](https://codeclimate.com/github/ronindesign/ts3phpframework/test_coverage)
+
+**Overview:** https://codeclimate.com/github/ronindesign/ts3phpframework
+
 ## Pull Request Requirement
 
 Any pull request that adds functional code must be accompanied by related (unit) test(s).
