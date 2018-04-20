@@ -21,7 +21,7 @@ Ref: [How to run Travis CI locally](https://stackoverflow.com/questions/21053657
 Example command history:
 ```shell
 BUILDID="build-$RANDOM"
-INSTANCE="travisci/ci-garnet:trusty-1512502259-986baf0"
+INSTANCE="travisci/ci-garnet:packer-1512502276-986baf0"
 docker run --name $BUILDID -dit $INSTANCE /sbin/init
 docker exec -it $BUILDID bash -l
 ```
