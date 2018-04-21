@@ -44,6 +44,16 @@ _Used when testing commands that require a target client_
 
 **Download (direct):** https://splamy.de/api/nightly/ts3ab/master/download
 
+Example `wget -O TS3AudioBot.zip https://splamy.de/api/nightly/ts3ab/master/download && unzip TS3AudioBot.zip`
+
+**Dependencies:** Mono `^5.10` | libopus | ffmpeg
+
+Example: `sudo apt-get install libopus-dev ffmpeg`
+
+_Mono install takes a few [extra steps](http://www.mono-project.com/download/stable/#download-lin)_
+
+Running client: `cd TS3AudioBot/ && mono TS3AudioBot.exe`
+
 ## Pull Request Requirement
 
 Any pull request that adds functional code must be accompanied by related (unit) test(s).
