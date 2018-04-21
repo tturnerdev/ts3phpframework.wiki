@@ -3,7 +3,9 @@ Download: http://dl.4players.de/ts/releases/
 ## Linux (64-bit)
 _Similar layout for 32-bit._
 
-Example `wget http://dl.4players.de/ts/releases/3.1.1/TeamSpeak3-Client-linux_amd64-3.1.1.run`
+Example - Download Installer:
+
+`wget http://dl.4players.de/ts/releases/3.1.1/TeamSpeak3-Client-linux_amd64-3.1.1.run`
 
 ### Binaries
 
