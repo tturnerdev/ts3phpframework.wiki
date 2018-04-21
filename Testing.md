@@ -34,6 +34,16 @@ Note on PHP and PHPUnit version compatibility:
 
 **Overview:** http://cs.sensiolabs.org/
 
+### TS3AudioBot
+
+_Used when testing commands that require a target client_
+
+**Version:** `^8.0`
+
+**Overview:** https://github.com/Splamy/TS3AudioBot
+
+**Download (direct):** https://splamy.de/api/nightly/ts3ab/master/download
+
 ## Pull Request Requirement
 
 Any pull request that adds functional code must be accompanied by related (unit) test(s).
